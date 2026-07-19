@@ -16,9 +16,9 @@ A PowerShell utility to optimize network performance and speed for Hyper-V Virtu
    * Press the **Windows Key**, type `PowerShell`.
    * Right-click **Windows PowerShell** and select **Run as Administrator**.
 
-2. Navigate to this directory:
+2. Navigate to the directory where you cloned or saved this script:
    ```powershell
-   cd "C:\Users\dinhq\Workspaces\hyperv-network-optimizer"
+   cd "C:\path\to\hyperv-network-optimizer"
    ```
 
 3. Execute the host optimization script:
@@ -34,7 +34,7 @@ A PowerShell utility to optimize network performance and speed for Hyper-V Virtu
 
 If your virtual machine (e.g., Windows VM) is experiencing slow download speeds but fast upload speeds, you must optimize the guest adapter settings.
 
-1. **Copy** the script file [optimize-guest.ps1](file:///C:/Users/dinhq/Workspaces/hyperv-network-optimizer/optimize-guest.ps1) from your host machine into the Virtual Machine.
+1. **Copy** the script file [optimize-guest.ps1](./optimize-guest.ps1) from your host machine into the Virtual Machine.
 2. Inside the Virtual Machine, open **Windows PowerShell** as Administrator.
 3. Run the guest script:
    ```powershell
